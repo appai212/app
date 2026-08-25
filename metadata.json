@@ -1,0 +1,6 @@
+{
+  "name": "Kinetic AI",
+  "description": "AI motion typography and auto caption video editor with animated templates, multi-track timeline, and pro styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
